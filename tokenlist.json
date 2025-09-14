@@ -1,0 +1,80 @@
+{
+  "name": "Wrapped Bitcoin Core Universal Token List",
+  "logoURI": "https://file.dexlab.space/file/48a754c8f078494e85d0016071741b80",
+  "keywords": ["wrapped", "bitcoin", "synthetic-asset"],
+  "timestamp": "2025-09-14T08:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tokens": [
+    {
+      "chainId": 101,
+      "address": "AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj",
+      "name": "Wrapped Bitcoin Core",
+      "symbol": "WBTCC",
+      "decimals": 8,
+      "totalSupply": "99900000000",
+      "currentSupply": "99897013000",
+      "priceUSD": 1.75,
+      "logoURI": "https://file.dexlab.space/file/48a754c8f078494e85d0016071741b80",
+      "extensions": {
+        "website": "https://wrappedbitcoin.ct.ws",
+        "email": "wrappedbitcoincore@gmail.com",
+        "twitter": "https://x.com/Wrappedbtcore",
+        "telegram": "https://t.me/wrappedbitcoincore",
+        "github": "https://github.com/wrappedbitcoincore",
+        "whitepaper": "https://wrappedbitcoin.ct.ws/wp-content/uploads/2025/09/WBTCC_Whitepaper.pdf",
+        "explorer": "https://solscan.io/token/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj",
+        "dex": "https://dex.coinmarketcap.com/token/solana/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj/",
+        "holders": "https://solscan.io/token/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj?visualize=true#holders",
+        "description": "WBTCC (Wrapped Bitcoin Core) is a wrapped representation of Bitcoin Core designed for Solana, pegged 1:1, providing cross-chain liquidity and decentralized trading."
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj",
+      "name": "Wrapped Bitcoin Core",
+      "symbol": "WBTCC",
+      "decimals": 8,
+      "totalSupply": "99900000000",
+      "currentSupply": "99897013000",
+      "priceUSD": 1.75,
+      "logoURI": "https://file.dexlab.space/file/48a754c8f078494e85d0016071741b80",
+      "extensions": {
+        "website": "https://wrappedbitcoin.ct.ws",
+        "email": "wrappedbitcoincore@gmail.com",
+        "twitter": "https://x.com/Wrappedbtcore",
+        "telegram": "https://t.me/wrappedbitcoincore",
+        "github": "https://github.com/wrappedbitcoincore",
+        "whitepaper": "https://wrappedbitcoin.ct.ws/wp-content/uploads/2025/09/WBTCC_Whitepaper.pdf",
+        "explorer": "https://etherscan.io/token/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj",
+        "dex": "https://dex.coinmarketcap.com/token/ethereum/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj/",
+        "description": "WBTCC (Wrapped Bitcoin Core) is a wrapped representation of Bitcoin Core designed for Ethereum, pegged 1:1, providing cross-chain liquidity and decentralized trading."
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj",
+      "name": "Wrapped Bitcoin Core",
+      "symbol": "WBTCC",
+      "decimals": 8,
+      "totalSupply": "99900000000",
+      "currentSupply": "99897013000",
+      "priceUSD": 1.75,
+      "logoURI": "https://file.dexlab.space/file/48a754c8f078494e85d0016071741b80",
+      "extensions": {
+        "website": "https://wrappedbitcoin.ct.ws",
+        "email": "wrappedbitcoincore@gmail.com",
+        "twitter": "https://x.com/Wrappedbtcore",
+        "telegram": "https://t.me/wrappedbitcoincore",
+        "github": "https://github.com/wrappedbitcoincore",
+        "whitepaper": "https://wrappedbitcoin.ct.ws/wp-content/uploads/2025/09/WBTCC_Whitepaper.pdf",
+        "explorer": "https://bscscan.com/token/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj",
+        "dex": "https://dex.coinmarketcap.com/token/bsc/AfPo6eecSJmeYd9cdM7qFB5Vt48hsMWzvp9hohBcvPkj/",
+        "description": "WBTCC (Wrapped Bitcoin Core) is a wrapped representation of Bitcoin Core designed for Binance Smart Chain (BSC), pegged 1:1, providing cross-chain liquidity and decentralized trading."
+      }
+    }
+  ]
+}
